@@ -21,6 +21,7 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
    * [Presentations](#Presentations)
    * [Summaries](#Summaries)
    * [Paper](#Paper)
+   * [Mails](#Mails)
  - [Other](#Other)
 
 # Courses
@@ -28,10 +29,10 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 ## DataCamp
 
 > In totaal heb ik 17 courses gevolgd. 
-> ![Datacamp](https://ibb.co/qW0TwGL)
+> ![Datacamp](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Datacamp.png)
 > 
 |Course | 
-|--|--|
+|--|
 |Introduction to Python|  
 |Intermediate Python|
 |Python Data Science Toolbox (Part 1)|
@@ -87,10 +88,18 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 
 # Communiation
 ## Presentations
+| Presentatie| Datum |
+|--|--|
+| Week 1 | 07-09-2020 |
+|Week 7|12-10-2020|
+> Voor de Powerpoints zie map: Communcation/Presentations
 
 ## Summaries
 
 ## Paper
+
+## Mails
+Ik ben van OrthoEyes de contactpersoon en verantwoordelijk voor het plannen voor meetings van buitenaf. Dus wanneer wij bijvoorbeeld meetings wilde inplannen met de fysiotherapie studenten of Jurriaan de Groot. Verder heb ik in het begin de meetings ingeplanned. 
 
 <!-- toc -->
 
