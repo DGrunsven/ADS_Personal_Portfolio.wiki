@@ -1,1 +1,99 @@
-Welcome to the ASD_Personal_Portfolio wiki!
+# ADS Portfolio - Donna van Grunsven
+
+>Tijdens mijn Software Engineering studie heb ik wat gelezen over machine learning, A.I. en natuurlijk Data Science in het algemeen, maar ben hier nog nooit direct mee in aanraking gekomen. Voor mij was dit daarom ook de voornaamste reden om deze minor te kiezen. Het afstuderen komt steeds dichterbij en ik vond het belangrijk dat ik tegen die tijd zo veel mogelijk domeinen binnen de software ontwikkeling te verkennen. 
+
+In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb gedaan/geleerd binnen het vakgebied data science.
+
+# Inhoudsopgave
+- [Courses](#Courses)
+  * [DataCamp](#DataCamp)
+  * [Jupyter Notebooks](#JupyterNotebooks)
+- [Domain Knowledge](#DomainKnowledge)
+
+- [Predictive Models](#PredictiveModels)
+  * [Sub-heading](#sub-heading-2)
+
+ - [Data preparation](#DataPreparation)
+ - [Data collection](#DataCollection)
+ - [Evaluation](#Evaluation)
+ - [Diagnostics of the learning process](#DiagnosticsOfTheLearningProcess)
+ - [Communication](#Communiation)
+   * [Presentations](#Presentations)
+   * [Summaries](#Summaries)
+   * [Paper](#Paper)
+ - [Other](#Other)
+
+# Courses
+
+## DataCamp
+
+> In totaal heb ik 17 courses gevolgd. 
+> ![Datacamp](https://ibb.co/qW0TwGL)
+> 
+|Course | 
+|--|--|
+|Introduction to Python|  
+|Intermediate Python|
+|Python Data Science Toolbox (Part 1)|
+|Python Data Science Toolbox (Part 2)|
+|pandas Foundations|
+|Introduction to Data Visualization in Python|
+|Statistical Thinking in Python (Part 1)|
+|Manipulating DataFrames with pandas|
+|Data Types for Data Science in Python|
+|Cleaning Data in Python|
+|Preprocessing for Machine Learning in Python|
+|Merging DataFrames with Pandas|
+|Exploratory Data Analysis in Python|
+|Hyperparameter Tuning in Python|
+|Writing Efficient Python Code|
+|Winning a Kaggle Competition in Python|
+|Introduction to Deep Learning with PyTorch|
+
+<!-- toc -->
+# Jupyter Notebooks
+
+> Zie map: 'Juptyer Notebooks PDF'
+
+<!-- toc -->
+
+# Domain Knowledge
+
+<!-- toc -->
+
+# Predictive Models
+
+<!-- toc -->
+
+# Data preparation
+
+<!-- toc -->
+
+# Data Visualization
+
+<!-- toc -->
+
+# Data collection
+
+<!-- toc -->
+
+# Evaluation
+
+<!-- toc -->
+
+# Diagnostics of the learning process
+
+<!-- toc -->
+
+# Communiation
+## Presentations
+
+## Summaries
+
+## Paper
+
+<!-- toc -->
+
+# Other
+
+<!-- toc -->
