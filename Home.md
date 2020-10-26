@@ -9,7 +9,7 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
   * [DataCamp](#DataCamp)
   * [Jupyter Notebooks](#JupyterNotebooks)
 - [Domain Knowledge](#DomainKnowledge)
-
+  * [Literature](#Literature)
 - [Predictive Models](#PredictiveModels)
   * [Sub-heading](#sub-heading-2)
 
@@ -59,6 +59,9 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 <!-- toc -->
 
 # Domain Knowledge
+## Literature
+Voor de paper heb ik begin oktober een soort 'literature review' gedaan over de huidige literatuur die voor ons relevant kon zijn.
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Literatuurlijst_review_01-10.png)
 
 <!-- toc -->
 
