@@ -11,6 +11,7 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 - [Domain knowledge](#Domain-knowledge)
   * [Literature](#Literature)
 - [Predictive models](#Predictive-models)
+  * [Random Forest Classifier](#Random-Forest-Classifier)
 - [Data visualization](#Data-visualization)
 - [Data preparation](#Data-preparation)
 - [Data collection](#Data-collection)
@@ -65,7 +66,8 @@ Voor de paper heb ik begin oktober een soort 'literature review' gedaan over de 
 <!-- toc -->
 
 # Predictive models
-
+## Random Forest Classifier
+In de komende periode ga ik kijken naar de toepassing van een Random Forest Classifier nadat we meer features hebben ontdekt. Door middel van decision trees
 <!-- toc -->
 
 # Data preparation
@@ -105,20 +107,24 @@ Tijdens meetings met Jeroen, Tony en Erwin heb ik notulen gemaakt. Deze staan in
 ## Paper
 Wegens mijn vorige universitaire achtergrond zal ik een grote rol spelen in het schrijven van de paper. Voor het team heb ik de huidige opzet gemaakt:
 
-Abstract
-Introduction
-Literature Review
-Methodology and frameworks
-Results (toegepaste models etc)
-Conclusion
-Future research
-References
+* Abstract
+* Introduction
+* Literature Review
+* Methodology and frameworks
+* Results (toegepaste models etc)
+* Conclusion
+* Future research
+* References
 
 Tijdens de eerste paar maanden heb ik voornamelijk gefocused op de literature review. 
 
 ## Mails
 Ik ben van OrthoEyes de contactpersoon en verantwoordelijk voor het plannen voor meetings van buitenaf. Dus wanneer wij bijvoorbeeld meetings wilde inplannen met de fysiotherapie studenten of Jurriaan de Groot. Verder heb ik in het begin de meetings ingeplanned. 
 
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Communications/Mails/Groep2_RF1.gif)
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Communications/Mails/Groep3_AB1.gif)
+
+>Gifs van alle gezamelijke bewegingen die de patientgroepen uitvoeren voor de studenten fysiotherapie
 <!-- toc -->
 
 # Other
