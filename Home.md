@@ -7,17 +7,16 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 # Inhoudsopgave
 - [Courses](#Courses)
   * [DataCamp](#DataCamp)
-  * [Jupyter Notebooks](#JupyterNotebooks)
-- [Domain Knowledge](#DomainKnowledge)
+  * [Jupyter Notebooks](#Jupyter-Notebooks)
+- [Domain knowledge](#Domain-knowledge)
   * [Literature](#Literature)
-- [Predictive Models](#PredictiveModels)
-  * [Sub-heading](#sub-heading-2)
-
- - [Data preparation](#DataPreparation)
- - [Data collection](#DataCollection)
- - [Evaluation](#Evaluation)
- - [Diagnostics of the learning process](#DiagnosticsOfTheLearningProcess)
- - [Communication](#Communiation)
+- [Predictive models](#Predictive-models)
+- [Data visualization](#Data-visualization)
+- [Data preparation](#Data-preparation)
+- [Data collection](#Data-collection)
+- [Evaluation](#Evaluation)
+- [Diagnostics of the learning process](#Diagnostics-of-the-learning-process)
+- [Communication](#Communiation)
    * [Presentations](#Presentations)
    * [Summaries](#Summaries)
    * [Paper](#Paper)
@@ -52,20 +51,20 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 |Introduction to Deep Learning with PyTorch|
 
 <!-- toc -->
-# Jupyter Notebooks
+## Jupyter Notebooks
 
 > Zie map: 'Juptyer Notebooks PDF'
 
 <!-- toc -->
 
-# Domain Knowledge
+# Domain knowledge
 ## Literature
 Voor de paper heb ik begin oktober een soort 'literature review' gedaan over de huidige literatuur die voor ons relevant kon zijn.
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Literatuurlijst_review_01-10.png)
 
 <!-- toc -->
 
-# Predictive Models
+# Predictive models
 
 <!-- toc -->
 
@@ -73,7 +72,10 @@ Voor de paper heb ik begin oktober een soort 'literature review' gedaan over de 
 
 <!-- toc -->
 
-# Data Visualization
+# Data visualization
+Samen met Tim heb ik in week 7 gewerkt aan de visualisatie van het verschil van de Z waarde (hoogte) van de armen bij het uitvoeren van bewegingen. Deze zijn door middel van Matplotlib geplot.
+
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Data%20Visualization/DV_z_sensor.png)
 
 <!-- toc -->
 
@@ -98,8 +100,21 @@ Voor de paper heb ik begin oktober een soort 'literature review' gedaan over de 
 > Voor de Powerpoints zie map: Communcation/Presentations
 
 ## Summaries
+Tijdens meetings met Jeroen, Tony en Erwin heb ik notulen gemaakt. Deze staan in onze Teams map. 
 
 ## Paper
+Wegens mijn vorige universitaire achtergrond zal ik een grote rol spelen in het schrijven van de paper. Voor het team heb ik de huidige opzet gemaakt:
+
+Abstract
+Introduction
+Literature Review
+Methodology and frameworks
+Results (toegepaste models etc)
+Conclusion
+Future research
+References
+
+Tijdens de eerste paar maanden heb ik voornamelijk gefocused op de literature review. 
 
 ## Mails
 Ik ben van OrthoEyes de contactpersoon en verantwoordelijk voor het plannen voor meetings van buitenaf. Dus wanneer wij bijvoorbeeld meetings wilde inplannen met de fysiotherapie studenten of Jurriaan de Groot. Verder heb ik in het begin de meetings ingeplanned. 
