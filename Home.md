@@ -75,11 +75,13 @@ Voor de oefening AF heb ik mogelijke features onderzocht voor patiëntgroep 1 en
 ## Bagging ensemble learning method 
 Nadat we het OR-ensemble verbetered  hadden leek het ons nuttig om ook naar andere ensemble learning methods te kijken voor vergelijking. Ik heb toentertijd gekeken naar Bagging, ofwel Bootstrap Aggregating. Initieel kreeg ik de volgende resultaten na het toepassen van de BaggingRegressor(). 
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Bagging1.png)
+
 Later zijn de hyperparameters nog getuned. **TODO**
 <!-- toc -->
 
 # Data preparation
 In week 12 heb ik samen met Emma en Jasmijn de volledige dataset geknipt en gecleaned. Ik heb category 3 gedaan voor alle oefeningen en groepen. Nadat we experimenten hadden uitgevoerd kwamen we tot de conclusie dat er veel ruis en protocol in de dataset zat. Door dit te knippen en transformeren zorgden we ervoor dat we niet het protocol aan het meten zijn. 
+
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Data%20Visualization/Data_clean_prep.png)
 <!-- toc -->
 
@@ -112,7 +114,7 @@ Op 2 decemember hebben wij als Ortho groep de fysiostudenten van Hogeschool Leid
 |--|--|
 | Week 1 | 07-09-2020 |
 |Week 7|12-10-2020|
-| Week 12 Public Presenation |27-11-2020 |
+| Week 12 Public Presentation |27-11-2020 |
 > Voor de Powerpoints zie map: Communication/Presentations
 
 ## Summaries
