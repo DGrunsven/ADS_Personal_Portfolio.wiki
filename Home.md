@@ -7,22 +7,25 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 # Inhoudsopgave
 - [Courses](#Courses)
   * [DataCamp](#DataCamp)
-  * [Jupyter Notebooks](#Jupyter-Notebooks)
+- [Reflection and evaluation](#Reflection-and-evaluation)
+  * [Mijn eigen contributie aan OrthoEyes](#Mijn-eigen-contributie-aan-OrthoEyes)
+  * [Mijn eigen leerdoelen](#Mijn-eigen-leerdoelen)
+  * [Het groepsproject OrthoEyes 2020](#Het-groepsproject-OrthoEyes-2020)
+- [Research project](#Research-project)
+- [Predictive analytics](#Predictive-analytics)
+  * [Experiment Week 8](#Experiment-Week-8)
+  * [Bagging ensemble learning method ](#Bagging-ensemble-learning-method)
 - [Domain knowledge](#Domain-knowledge)
   * [Literature](#Literature)
-- [Predictive models](#Predictive-models)
-  * [Random Forest Classifier](#Random-Forest-Classifier)
-- [Data visualization](#Data-visualization)
-- [Data preparation](#Data-preparation)
-- [Data collection](#Data-collection)
-- [Evaluation](#Evaluation)
-- [Diagnostics of the learning process](#Diagnostics-of-the-learning-process)
+- [Data preprocessing](#Data-preprocessing)
+  * [Data visualization](#Data-visualization)
+  * [Data preparation](#Data-preprocessing)
+  * [Data collection](#Data-collection)
 - [Communication](#Communiation)
    * [Presentations](#Presentations)
    * [Summaries](#Summaries)
    * [Paper](#Paper)
    * [Mails](#Mails)
- - [Other](#Other)
 
 # Courses
 
@@ -52,12 +55,63 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
 |Introduction to Deep Learning with PyTorch|
 
 <!-- toc -->
-## Jupyter Notebooks
 
-> Zie map: 'Juptyer Notebooks PDF'
-- Experiment notebook voor onderzochte features AF week 8
-- Bagging notebook ensemble learning method + hyperparameter tuning week 14
+# Reflection and evaluation
+## Mijn eigen contributie aan OrthoEyes
+Aan het begin van het project heb ik mij voornamelijk geconcentreerd om Datacamp bij te werken. Ik kwam er iets later achter dat er twee organisaties op Datacamp waren, dus toen zag ik dat ik nog een flink aantal cursussen bij moest werken. Uiteindelijk heb ik alle toegewezen Datacamp cursussen voltooid. Verder heb ik nog nooit met Python geprogrammeerd en de omgeving Jupyter Notebooks voor het gebruik van de machine learning models was ook nieuw voor me. Ik heb twee tutorial lessen van Jeroen gemaakt. Ik ben halverwege gestopt omdat de wiskunde me iets te veel werd jammer genoeg. Tenslotte heb ik in het begin de Trello en Scrum retrospective omgeving ingericht en opgeschoond. 
 
+Binnen de projectgroep heb ik de communicatie rol op me genomen. Dit betekende dat ik bijvoorbeeld vergaderingen plande met begeleiders of externe partijen. Ik heb bijvoorbeeld contact opgenomen met de fysiotherapie studenten van de Hogeschool Leiden voor relevante literatuur of vergaderingen. Er was een situatie waar de communicatie niet helemaal lekker liep tussen Brian en ons groepje. Ik had nog voorgesteld om Brian te berichten toen we hem niet in onze vergadering zagen, maar het groepje vond dit niet nodig. Achteraf had ik toch op eigen initiatief een bericht moeten versturen om deze miscommunicatie te voorkomen. Verder heb ik voor elke vergadering notullen gemaakt en deze bijgehouden in Teams zelf. Hier heeft mijn groepje veel baat bij gehad. 
+
+Qua contributie aan OrthoEyes heb ik in duo’s samengewerkt of individueel features geselecteerd en modellen getraind. Ik heb samen met Tim naar de symmetrie visualisaties gekeken van patiënten. Dit was interessant om te kijken of we uit deze plotjes nuttige features konden achterhalen. Emma en ik hebben samen nog de plotjes van de acceleratie en snelheid van bewegingen van patiënten bestudeerd en verwerkt in een handig schema. Hieruit zijn later nog nuttige features aan het OR-ensemble toegevoegd. Later in het project heb ik samen met Jasmijn en Emma ook heel de dataset gecleaned om de noise van de oefeningen te verminderen. Verder werden er ook oefeningen onnodig dubbel uitgevoerd. 
+
+Tenslotte heb ik qua model training nuttige features van de AF oefening onderzocht en verwerkt in het OR-ensemble. Dit heb ik aan de hand van het opzetten van een experiment gedaan die Danny en Beau hadden opgesteld in ortho_lib. Later heb ik de ensemble learning method Bagging onderzocht en geïmplementeerd met de OrthoEyes dataset. Ik heb de hyperparameters getuned en hiervan een visualisatie gemaakt. Ik heb ik de resultaten met het bestaande OR-ensemble vergeleken en deze in de paper verwerkt. Qua paper heb ik in de paper de introductie, literature review, data intro en sensor recordings geschreven. Over de loop van het project heb ik literatuur gereviewed en zelf ook bijgedragen aan het vinden van nuttige literatuur. Tenslotte heb ik projectleden geholpen met hun stukjes in de paper en veel review sessies gedaan.  
+Achteraf ben ik tevreden met mijn eigen contributie aan het project. Ik heb veel geleerd en heb naast duo werk ook individueel werk aangeleverd voor OrthoEyes. Voor een volgende keer zou ik iets meer uit mijn comfort zone stappen en iets moeilijkere taken op me nemen zoals de methodes programmeren in de Ortho library zelf.  
+(529 woorden)
+
+## Mijn eigen leerdoelen
+Toen ik deze minor startte had ik als voornaamste doel om mijn kennis rondom data science uit te breiden. Zelf studeer ik Software Engineering en het gebied rondom machine learning en artificial intelligence leek mij altijd al interessant. Het hele concept van machine learning werd vooral door de media enorm populair en tegelijkertijd complex gemaakt. Tijdens deze minor hoopte ik deze complexiteit te kunnen doorgronden en wie weet ooit te kunnen toepassen in mijn eigen projecten. 
+
+In feite keek ik het meeste op tegen de wiskundige elementen van deze minor. In vergelijking met mijn eigen opleiding Software Engineering, kent machine learning veel meer verbintenis met wiskunde. Als programmeur maak ik gebruik van bijvoorbeeld de scikit-learn bibliotheek voor classificatie problemen tijden het OrthoEyes project. Hier zitten allerlei wiskundige formules achter. In het begin van de minor probeerde ik mij hier verder in te verdiepen. Voor het project hadden we bijvoorbeeld ook rotatie data waar aardig wat wiskunde achter zat qua berekening. Later in het project heb ik mij erbij neergelegd dat mijn wiskunde achterstand hiervoor te erg is en ik mij alleen ga richten op de basis wiskunde die tijdens de hoorcolleges zijn uitgelegd. 
+Het leren van Python en het toepassen van machine learning modellen was een van mijn voornaamste doelen tijdens deze minor. Datacamp en de Juptyer Notebooks opdrachten hebben mij hier erg bij geholpen. Uiteindelijk heb ik alle cursussen op Datacamp doorlopen. Vooral in het begin vond ik het erg fijn dat we soort van ‘huiswerk’ hadden met directe feedback en duidelijke opdrachten. Echter vond ik wel dat er te veel code voor je werd ingevuld, wat je leerproces enigszins belemmerde. Tijdens het project niet echt methodes geschreven in ortho_lib. Beau en Danny hadden al een aardige achtergrond in Python en zij hebben eigenlijk alle back-end programming taken op zich genomen. 
+
+Tijdens het begin van het project heb ik vooral samengewerkt met andere teamleden. Bijvoorbeeld symmetrie visualisaties samen met Tim of de acceleratie en snelheden van bewegingen analyseren met Emma. Later hebben Emma, Jasmijn en ik ook nog heel de dataset gecleaned. Zelf heb ik nog gekeken naar het achterhalen van nuttige features uit de AF oefening. Hieruit zijn een aantal features gekozen die zijn toegevoegd aan het OR-ensemble. Tenslotte toen we het OR-ensemble gingen vergelijken met bestaande state-of-the-art modellen heb ik individueel het model Bagging uitgewerkt. Daar ben ik erg tevreden mee. 
+
+Als ik achteraf terugkijk naar mijn gestelde leerdoelen dan zijn die aardig bereikt. Ik ben verschillende keren uit mijn comfort zone gestapt om individueel taken uit te voeren wat betreft machine learning. Liever had ik meer Python programmeer taken op me genomen, maar gezien de tijd en mijn wiskundige achtergrond was het beter om dit aan andere teamleden toe te vertrouwen. Gezien mijn vorige universitaire achtergrond had ik niet veel moeite om de paper te schrijven. Het was natuurlijk wennen om een beta paper te schrijven, maar veel elementen overlappen toch wel van het alpha vakgebied. Kortom kan ik stellen dat een groot gedeelte van mijn eerder gestelde leerdoelen is behaald en dat ik enorm veel geleerd heb van deze minor. 
+(515 woorden)
+
+## Het groepsproject OrthoEyes
+Achteraf als ik terugblik op de groepssamenwerking dan ben ik over het algemeen tevreden. Hoewel er verschil was in werk ethiek heeft dit nooit tot een daadwerkelijk probleem geleid. Een verbeterpunt voor mezelf is dat ik een soortgelijke situatie meer assertiviteit toon. Dit is een concept waar ik al langer aan probeer te werken, maar wat ik erg moeilijk vind om toe te passen in de praktijk. Zelf was ik persoonlijk geen voorstander om elke dag 8 uur in een videocall te zitten wegens het bekende “Teams-fatigue”, maar dat heb ik nooit echt duidelijk weten in te brengen. Ik heb hier gehoor aan gegeven tijdens een retrospective, maar dit werd later niet geïmplementeerd. Ik vind het achteraf jammer dat ik hier niet duidelijker ik ben geweest, gezien mijn productiviteit dan waarschijnlijk hoger was geweest. 
+
+Een ander punt wat qua groepsproject in het begin ook niet helemaal lekker liep was de onzekerheid aan het begin. Bijvoorbeeld wat nou precies het hele idee was voor OrthoEyes en wat we moesten verbeteren. Er kwamen ook allerlei verwarrende signalen zoals de data opnieuw verzamelen, meer nieuwe data creëren door een data generator of afwachten tot er een nieuw protocol beschikbaar was. Vooral de eerste paar weken konden we eigenlijk niet echt van start omdat er weinig duidelijkheid van zowel de opdrachtgever als de opdracht zelf was. Dit is later natuurlijk opgelost en gaf ons direct een boost voor een flinke inhaalslag. 
+
+Een groot pluspunt van het groepsproject vind ik voornamelijk het feit dat we onze doelen later duidelijk konden stellen en behalen. Normaliter ben ik gewend om in de laatste weken nog 60% van het project te moeten uitvoeren. Echter deze keer liepen we enorm voor op schema en werden problemen erg snel opgelost. Naar mijn idee waren we een erg gemotiveerd team dat voor het beste resultaat streefde. Als voorbeeld natuurlijk dat een deel van ons geïnteresseerd is in het daadwerkelijk publiceren van de paper. Dit leverde eerst een discussiepunt op binnen de groep. Ik had dit doel namelijk niet voor ogen. Gelukkig zijn we wel tot een overeenkomst gekomen hierover namelijk: voor nu leveren we de paper op voor de minor. Later na het inleverpunt kunnen teamleden nog altijd besluiten om verder te gaan tot publicatie. 
+
+Tenslotte kon iedereen in de groep kon ook op elk moment zijn of haar ergernissen kwijt en hier werd altijd op een volwassen manier mee omgegaan. Als ik achteraf terugkijk op de groepssamenwerking en productiviteit dan kan ik met gemak stellen dat dit een van de beste projectgroepen is die ik tot nu toe heb gehad. 
+(430 woorden)
+
+<!-- toc -->
+
+# Research project
+Wat ik allereerst opmerkelijk vond is dat OrthoEyes al verschillende iteraties heeft gehad. Aan het begin van het project legde Tony uit dat de dataset bijvoorbeeld rekenfouten bevatte en dat er niet een duidelijke ordening aanwezig was tussen de patiëntgroepen. Ook is de dataset van OrthoEyes medisch, dus een groot gedeelte was geanonimiseerd. Al met al zorgt dit voor een complexe dataset waarvan een oplossing van het probleem niet direct duidelijk is. Echter was het probleemdomein in de laatste paper van Jeroen Vuurens, Tony Andrioli en Erwin de Vlugt wel duidelijk. Het verbeteren van hun OR-ensemble werd ons hoofddoel met daarbij het zoeken naar simpele features die hopelijk onderscheid konden geven tussen patiëntgroep 1 versus de rest. De grote uitdaging daarnaast was proberen groep 2 van 3 te onderscheiden. In een later stadium hebben we besloten om ook het OR-ensemble te vergelijken met state-of-the-art ensemble learning methods. Dit hebben we gedaan met een kwalitatieve aanpak door experimenten op te zetten die de OrthoEyes dataset gebruikte.
+ 
+Het uiteindelijk doel van OrthoEyes is een versnelling van de diagnose van schouderklachten aan de hand van camerabeelden in een wachtkamer. Deze technologie zal de dokter ondersteunen doordat het model al een indicatie heeft gedaan qua classificatie. Gezien de features die wij hebben toegevoegd aan het OR-ensemble relatief makkelijk te onderscheiden zijn via camera, denk ik dat er een sterke basis aanwezig is voor toekomstige studies. 
+
+De belangrijkste vinding van ons project is dat het OR-ensemble met een recall van 1.0 patiëntgroepen van elkaar kan onderscheiden. Hierin zijn twee belangrijke classificaties namelijk patiënt of geen patiënt (1 versus groep 2, 3 en 4) en de mate van scheuren in het schoudergebied (2 versus groep 3 en 4). Het OR-ensemble is ook vergeleken met bestaande state-of-the-art modellen zoals Adaboost, Random Forest, SVC en Bagging.
+
+Om het project goed uit te voeren hebben wij gebruik gemaakt van Scrum en Trello. Van Scrum hebben we elementen gepakt die voor ons het beste werkten qua productiviteit zoals de Daily Stand Up en Retrospective. Verder hebben we de Trello omgeving dagelijks bijgewerkt en uitgebreid geraadpleegd tijdens planningen en stand ups. We hebben veel gebruik gemaakt van de kolommen om zo taken in categorieën in te delen, omdat dit een beter overzicht voor ons gaf. 
+
+<!-- toc -->
+
+# Predictive analytics
+## Experiment Week 8
+Voor de oefening AF heb ik mogelijke features onderzocht voor patiëntgroep 1 en 3 en deze in een experiment uitgevoerd. In dit experiment kijk ik naar het hoogte verschil van sensor 6 en 9, aldus de polsen. Hoogte is in het algemeen een interessante feature, omdat je hiermee een classificatie kan maken. Patiënten uit groep 1 kunnen natuurlijk veel hoger met hun polsen komen in vergelijking met categorie 3. Tegelijkertijd bleek het ook nuttig om te kijken naar de sensoren van de schouders en ellebogen qua hoogte verschil. Deze info is later verwerkt in de features van ortho_lib3.
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/experiment.png) 
+
+## Bagging ensemble learning method 
+Nadat we het OR-ensemble verbetered  hadden leek het ons nuttig om ook naar andere ensemble learning methods te kijken voor vergelijking. Ik heb toentertijd gekeken naar Bagging, ofwel Bootstrap Aggregating. Initieel kreeg ik de volgende resultaten na het toepassen van de BaggingRegressor(). 
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Bagging1.png)
+
+Later zijn de hyperparameters nog getuned. **TODO**
 <!-- toc -->
 
 # Domain knowledge
@@ -68,24 +122,8 @@ Verder heb ik later in week 13-15 nog nuttige literatuur gevonden voor in de pap
 
 <!-- toc -->
 
-# Predictive models
-## Experiment week 8
-Voor de oefening AF heb ik mogelijke features onderzocht voor patiëntgroep 1 en 3 en deze in een experiment gegooid. In dit experiment kijk ik naar het hoogte verschil van sensor 6 en 9, aldus de polsen. 
-
-## Bagging ensemble learning method 
-Nadat we het OR-ensemble verbetered  hadden leek het ons nuttig om ook naar andere ensemble learning methods te kijken voor vergelijking. Ik heb toentertijd gekeken naar Bagging, ofwel Bootstrap Aggregating. Initieel kreeg ik de volgende resultaten na het toepassen van de BaggingRegressor(). 
-![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Bagging1.png)
-
-Later zijn de hyperparameters nog getuned. **TODO**
-<!-- toc -->
-
-# Data preparation
-In week 12 heb ik samen met Emma en Jasmijn de volledige dataset geknipt en gecleaned. Ik heb category 3 gedaan voor alle oefeningen en groepen. Nadat we experimenten hadden uitgevoerd kwamen we tot de conclusie dat er veel ruis en protocol in de dataset zat. Door dit te knippen en transformeren zorgden we ervoor dat we niet het protocol aan het meten zijn. 
-
-![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Data%20Visualization/Data_clean_prep.png)
-<!-- toc -->
-
-# Data visualization
+# Data preprocessing
+## Data visualization
 Samen met Tim heb ik in week 7 gewerkt aan de visualisatie van het verschil van de Z waarde (hoogte) van de armen bij het uitvoeren van bewegingen. Deze zijn door middel van Matplotlib geplot. Aan de hand hiervan konden we de symmetrie van bewegingen met name de pols- en armpunten beoordelen. Dit was vooral om te visualiseren of het nuttig was om het hoogte verschil van bepaalde features te onderzoeken. Later heb ik een experiment gemaakt op basis van hoogte verschil over de polspunten om patiëntgroep 1 van 3 te onderscheiden tijdens de AF oefening.
 
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Data%20Visualization/DV_z_sensor.png)
@@ -95,20 +133,18 @@ In week 10 heb ik met Emma gekeken naar de acceleratie van de elleboog vergelijk
 
 <!-- toc -->
 
-# Data collection
+## Data cleaning
+In week 12 heb ik samen met Emma en Jasmijn de volledige dataset geknipt en gecleaned. Ik heb category 3 gedaan voor alle oefeningen en groepen. Nadat we experimenten hadden uitgevoerd kwamen we tot de conclusie dat er veel ruis en protocol in de dataset zat. Door dit te knippen en transformeren zorgden we ervoor dat we niet het protocol aan het meten zijn. 
+
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Data%20Visualization/Data_clean_prep.png)
+<!-- toc -->
+
+## Data collection
 Op 2 decemember hebben wij als Ortho groep de fysiostudenten van Hogeschool Leiden geholpen met hun protocol. We hebben allemaal verschillende oefeningen uitgevoerd voor de camera voor data collectie. 
 
 <!-- toc -->
 
-# Evaluation
-
-<!-- toc -->
-
-# Diagnostics of the learning process
-
-<!-- toc -->
-
-# Communiation
+# Communication
 ## Presentations
 | Presentatie| Datum |
 |--|--|
@@ -118,28 +154,31 @@ Op 2 decemember hebben wij als Ortho groep de fysiostudenten van Hogeschool Leid
 > Voor de Powerpoints zie map: Communication/Presentations
 
 ## Summaries
-Tijdens meetings met Jeroen, Tony en Erwin heb ik notulen gemaakt. Deze staan in onze Teams map. 
+Tijdens meetings met Jeroen, Tony, Jurriaan, Brian, Ruud, Gerda en Erwin heb ik van elke wekelijkse meeting notulen gemaakt. Deze staan in onze Teams map. 
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Communications/Meetings_notulen.png)
 
 ## Paper
-Wegens mijn vorige universitaire achtergrond zal ik een grote rol spelen in het schrijven van de paper. Voor het team heb ik de huidige opzet gemaakt:
-
-* Abstract
-* Introduction
-* Literature Review
-* Methodology and frameworks
-* Results (toegepaste models etc)
-* Conclusion
-* Future research
-* References
-
-Tijdens de eerste paar maanden heb ik voornamelijk gefocused op de literature review. Deze is later bij het aanpassen van de structuur opgedeeld en verwerkt in andere hoofdstukken. Verder heb ik de volgende hoofdstukken in de paper geschreven:
+Wegens mijn vorige universitaire achtergrond heb ik grote bijdrage geleverd aan de paper en de opzet hiervan. Tijdens de eerste paar maanden heb ik voornamelijk gefocused op de literature review. Deze is later bij het aanpassen van de structuur opgedeeld en verwerkt in andere hoofdstukken. Verder heb ik de volgende hoofdstukken in de paper geschreven:
 
 - Introduction
-- FOB
-- Literature review (later verwerkt in andere hoofdstukken) 
-- 5c III Bagging
-- Proofreading en zinnen verbeterd
+- 2. Data intro
+- 2.1 Sensor recordings
+- Literature review (later verwerkt in andere hoofdstukken zoals Models en Results) 
+- 5.3.3 Bagging
+- Bronnenlijst
+- Proofreading en zinnen verbeterd van andere teamleden
+
+Verder heb ik de volgende literatuur gevonden en gebruikt in de paper:
+
+Meskers, C. G. M., Fraterman, H., van der Helm, F. C. T., Vermeulen, H. M., & Rozing, P. M. (1999). Calibration of the “Flock of Birds” electromagnetic tracking device and its application in shoulder motion studies. Journal of Biomechanics, 32(6), 629–633. https://doi.org/10.1016/s0021-9290(99)00011-1  
+Zhang, C., & Ma, Y. (2012). Ensemble Machine Learning. Springer Publishing. https://doi.org/10.1007/978-1-4419-9326-7 
+
+Verder had ik andere artikelen gevonden zoals: 
+Li, J., Cheng, K., Wang, S., Morstatter, F., Trevino, R. P., Tang, J., & Liu, H. (2018). Feature Selection. ACM Computing Surveys, 50(6), 1–45. https://doi.org/10.1145/3136625
+Dosilovic, F. K., Brcic, M., & Hlupic, N. (2018). Explainable artificial intelligence: A survey. 2018 41st International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO), 38–48. https://doi.org/10.23919/mipro.2018.8400040
+A Machine Learning Primer - Mihail Eric
+
+Deze bleken echter niet relevant te zijn voor onze paper. 
 
 ## Mails
 Ik ben van OrthoEyes de contactpersoon en verantwoordelijk voor het plannen voor meetings van buitenaf. Dus wanneer wij bijvoorbeeld meetings wilde inplannen met de fysiotherapie studenten of Jurriaan de Groot. 
@@ -147,8 +186,4 @@ Ik ben van OrthoEyes de contactpersoon en verantwoordelijk voor het plannen voor
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Communications/Mails/Groep2_RF1.gif)
 
 >Gifs van alle gezamelijke bewegingen die de patientgroepen uitvoeren voor de studenten fysiotherapie
-<!-- toc -->
-
-# Other
-
 <!-- toc -->
