@@ -120,6 +120,18 @@ Voor de paper heb ik begin oktober een soort 'literature review' gedaan over de 
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Literatuurlijst_review_01-10.png)
 Verder heb ik later in week 13-15 nog nuttige literatuur gevonden voor in de paper.
 
+Verder heb ik de volgende literatuur gevonden en gebruikt in de paper:
+
+>Een relevant onderzoek uit 1999 wat benadrukt dat het FoB systeem goed kan worden toegepast bij het onderzoeken van schouder bewegingen. Hierin wordt ook meerdere malen verwezen naar het werk van dr. Jurriaan de Groot.
+Meskers, C. G. M., Fraterman, H., van der Helm, F. C. T., Vermeulen, H. M., & Rozing, P. M. (1999). Calibration of the “Flock of Birds” electromagnetic tracking device and its application in shoulder motion studies. Journal of Biomechanics, 32(6), 629–633. https://doi.org/10.1016/s0021-9290(99)00011-1
+
+>Een boek wat samengesteld is uit ensemble machine learning methodes. Hieruit heb ik voornamelijk info voor de literature review en inspiratie gehaald voor het OR-ensemble te vergelijken met bestaande state-of-the-art methodes. 
+Zhang, C., & Ma, Y. (2012). Ensemble Machine Learning. Springer Publishing. https://doi.org/10.1007/978-1-4419-9326-7
+
+Verder had ik andere artikelen gevonden zoals: Li, J., Cheng, K., Wang, S., Morstatter, F., Trevino, R. P., Tang, J., & Liu, H. (2018). Feature Selection. ACM Computing Surveys, 50(6), 1–45. https://doi.org/10.1145/3136625 Dosilovic, F. K., Brcic, M., & Hlupic, N. (2018). Explainable artificial intelligence: A survey. 2018 41st International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO), 38–48. https://doi.org/10.23919/mipro.2018.8400040 A Machine Learning Primer - Mihail Eric
+
+Deze bleken echter niet relevant te zijn voor onze paper.
+
 <!-- toc -->
 
 # Data preprocessing
