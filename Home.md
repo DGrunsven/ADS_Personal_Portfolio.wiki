@@ -84,7 +84,7 @@ Achteraf als ik terugblik op de groepssamenwerking dan ben ik over het algemeen 
 
 Een ander punt wat qua groepsproject in het begin ook niet helemaal lekker liep was de onzekerheid aan het begin. Bijvoorbeeld wat nou precies het hele idee was voor OrthoEyes en wat we moesten verbeteren. Er kwamen ook allerlei verwarrende signalen zoals de data opnieuw verzamelen, meer nieuwe data creëren door een data generator of afwachten tot er een nieuw protocol beschikbaar was. Vooral de eerste paar weken konden we eigenlijk niet echt van start omdat er weinig duidelijkheid van zowel de opdrachtgever als de opdracht zelf was. Dit is later natuurlijk opgelost en gaf ons direct een boost voor een flinke inhaalslag. 
 
-Een groot pluspunt van het groepsproject vind ik voornamelijk het feit dat we onze doelen later duidelijk konden stellen en behalen. Normaliter ben ik gewend om in de laatste weken nog 60% van het project te moeten uitvoeren. Echter deze keer liepen we enorm voor op schema en werden problemen erg snel opgelost. Naar mijn idee waren we een erg gemotiveerd team dat voor het beste resultaat streefde. Als voorbeeld natuurlijk dat een deel van ons geïnteresseerd is in het daadwerkelijk publiceren van de paper. Dit leverde eerst een discussiepunt op binnen de groep. Ik had dit doel namelijk niet voor ogen. Gelukkig zijn we wel tot een overeenkomst gekomen hierover namelijk: voor nu leveren we de paper op voor de minor. Later na het inleverpunt kunnen teamleden nog altijd besluiten om verder te gaan tot publicatie. 
+Een groot pluspunt van het groepsproject vind ik voornamelijk het feit dat we onze doelen later duidelijk konden stellen en behalen. Normaliter ben ik gewend om in de laatste weken nog 60% van het project te moeten uitvoeren. Echter deze keer liepen we enorm voor op schema en werden problemen erg snel opgelost. Naar mijn idee waren we een erg gemotiveerd team dat voor het beste resultaat streefde. Als voorbeeld natuurlijk dat een deel van ons geïnteresseerd is in het daadwerkelijk publiceren van de paper. Dit leverde eerst een discussiepunt op binnen de groep. Ik had dit doel namelijk niet voor ogen. Gelukkig zijn we wel tot een overeenkomst gekomen hierover namelijk: voor nu leveren we de paper op voor de minor. Later na het inleverpunt kunnen teamleden nog altijd besluiten om verder te gaan tot publicatie. (430 woorden)
 
 Tenslotte kon iedereen in de groep kon ook op elk moment zijn of haar ergernissen kwijt en hier werd altijd op een volwassen manier mee omgegaan. Als ik achteraf terugkijk op de groepssamenwerking en productiviteit dan kan ik met gemak stellen dat dit een van de beste projectgroepen is die ik tot nu toe heb gehad. 
 (430 woorden)
@@ -182,10 +182,11 @@ Op 2 decemember hebben wij als Ortho groep de fysiostudenten van Hogeschool Leid
 | Week 1 | 07-09-2020 |
 |Week 7|12-10-2020|
 | Week 12 Public Presentation |27-11-2020 |
+| Final Presentation 22 | 22-01-2021 |
 > Voor de Powerpoints zie map: Communication/Presentations
 
 ## Summaries
-Tijdens meetings met Jeroen, Tony, Jurriaan, Brian, Ruud, Gerda en Erwin heb ik van elke wekelijkse meeting notulen gemaakt. Deze staan in onze Teams map. 
+Tijdens meetings met Jeroen, Tony, Jurriaan, Brian, Ruud, Gerda en Erwin heb ik van elke wekelijkse meeting notulen gemaakt. Deze staan in onze Teams map. In totaal zijn dit 28 pagina's aan notulen geweest. Mijn groepje kon op een later moment altijd terug kijken in de aantekeningen over wat de begeleiders hadden geadviseerd. Dit was erg handig. 
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Communications/Meetings_notulen.png)
 
 ## Paper
