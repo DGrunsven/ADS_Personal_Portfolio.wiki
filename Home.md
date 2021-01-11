@@ -21,7 +21,7 @@ In deze portfolio licht ik mijn werkzaamheden toe en wat ik tijdens de minor heb
   * [Data visualization](#Data-visualization)
   * [Data preparation](#Data-preprocessing)
   * [Data collection](#Data-collection)
-- [Communication](#Communiation)
+- [Communication](#Communication)
    * [Presentations](#Presentations)
    * [Summaries](#Summaries)
    * [Paper](#Paper)
@@ -79,7 +79,7 @@ Tijdens het begin van het project heb ik vooral samengewerkt met andere teamlede
 Als ik achteraf terugkijk naar mijn gestelde leerdoelen dan zijn die aardig bereikt. Ik ben verschillende keren uit mijn comfort zone gestapt om individueel taken uit te voeren wat betreft machine learning. Liever had ik meer Python programmeer taken op me genomen, maar gezien de tijd en mijn wiskundige achtergrond was het beter om dit aan andere teamleden toe te vertrouwen. Gezien mijn vorige universitaire achtergrond had ik niet veel moeite om de paper te schrijven. Het was natuurlijk wennen om een beta paper te schrijven, maar veel elementen overlappen toch wel van het alpha vakgebied. Kortom kan ik stellen dat een groot gedeelte van mijn eerder gestelde leerdoelen is behaald en dat ik enorm veel geleerd heb van deze minor. 
 (515 woorden)
 
-## Het groepsproject OrthoEyes
+## Het groepsproject OrthoEyes 2020
 Achteraf als ik terugblik op de groepssamenwerking dan ben ik over het algemeen tevreden. Hoewel er verschil was in werk ethiek heeft dit nooit tot een daadwerkelijk probleem geleid. Een verbeterpunt voor mezelf is dat ik een soortgelijke situatie meer assertiviteit toon. Dit is een concept waar ik al langer aan probeer te werken, maar wat ik erg moeilijk vind om toe te passen in de praktijk. Zelf was ik persoonlijk geen voorstander om elke dag 8 uur in een videocall te zitten wegens het bekende “Teams-fatigue”, maar dat heb ik nooit echt duidelijk weten in te brengen. Ik heb hier gehoor aan gegeven tijdens een retrospective, maar dit werd later niet geïmplementeerd. Ik vind het achteraf jammer dat ik hier niet duidelijker ik ben geweest, gezien mijn productiviteit dan waarschijnlijk hoger was geweest. 
 
 Een ander punt wat qua groepsproject in het begin ook niet helemaal lekker liep was de onzekerheid aan het begin. Bijvoorbeeld wat nou precies het hele idee was voor OrthoEyes en wat we moesten verbeteren. Er kwamen ook allerlei verwarrende signalen zoals de data opnieuw verzamelen, meer nieuwe data creëren door een data generator of afwachten tot er een nieuw protocol beschikbaar was. Vooral de eerste paar weken konden we eigenlijk niet echt van start omdat er weinig duidelijkheid van zowel de opdrachtgever als de opdracht zelf was. Dit is later natuurlijk opgelost en gaf ons direct een boost voor een flinke inhaalslag. 
@@ -108,10 +108,24 @@ Voor de oefening AF heb ik mogelijke features onderzocht voor patiëntgroep 1 en
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/experiment.png) 
 
 ## Bagging ensemble learning method 
-Nadat we het OR-ensemble verbetered  hadden leek het ons nuttig om ook naar andere ensemble learning methods te kijken voor vergelijking. Ik heb toentertijd gekeken naar Bagging, ofwel Bootstrap Aggregating. Initieel kreeg ik de volgende resultaten na het toepassen van de BaggingRegressor(). 
-![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Bagging1.png)
+Nadat we het OR-ensemble verbeterd  hadden leek het ons nuttig om ook naar andere ensemble learning methods te kijken voor vergelijking. Ik heb toentertijd gekeken naar Bagging, ofwel Bootstrap Aggregating. Dit is een ensemble learning algoritme dat voorspellingen van decision trees combineert. Er wordt een bootstrap sampling techniek toegepast om zo de populatie te voorspellen aan de hand van een kleine data sample. Gezien OrthoEyes een redelijk kleine dataset heeft, leek Bagging mij ook een goede keuze voor een vergelijking met het OR-ensemble. De Bagging ensemble learning method heb ik gevonden uit het boek: 
 
-Later zijn de hyperparameters nog getuned. **TODO**
+Zhang, C., & Ma, Y. (2012). Ensemble Machine Learning. Springer Publishing. https://doi.org/10.1007/978-1-4419-9326-7
+
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Baggin_code.png)
+Hier wordt ook StratifiedKFold toegepast zoals bij de rest van de experimenten. Dit wil je uiteraard altijd toepassen. Qua hyperparameter tuning heb ik eerst een boxplot gebruikt om de twee hyperparameters: n_estimators and max_samples te tunen. Later heb ik dit veranderd naar een line diagram die de accuracy, precision en recall beter weergeeft.  
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Bagging_hyper_v1.png)
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Bagging_hyper_v2.png)
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/hyper_code.png)
+
+n_estimators is een van de belangrijkste hyperparameters omdat deze het aantal decision trees aangeeft in het ensemble. Hoewel men denkt dat meer trees tot overfitting leidt is dit bij Bagging niet het geval door de stochastische aard van het algoritme.  
+
+De uiteindelijke test en validatie resultaten van het Bagging model zijn als volgt:
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/test_vali.png)
+Opmerkelijk is dat bij het tweede experiment (2 versus groep 3 en 4), dat de test resultaten beter zijn dan tijdens het trainen van het model. Dit kan op basis zijn van puur geluk door de kleine data set. 
+
+Volledige notebook hier: [klik](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Predictive_Models/Bagging-final-model.pdf)
+
 <!-- toc -->
 
 # Domain knowledge
@@ -123,9 +137,12 @@ Verder heb ik later in week 13-15 nog nuttige literatuur gevonden voor in de pap
 Verder heb ik de volgende literatuur gevonden en gebruikt in de paper:
 
 >Een relevant onderzoek uit 1999 wat benadrukt dat het FoB systeem goed kan worden toegepast bij het onderzoeken van schouder bewegingen. Hierin wordt ook meerdere malen verwezen naar het werk van dr. Jurriaan de Groot.
+
 Meskers, C. G. M., Fraterman, H., van der Helm, F. C. T., Vermeulen, H. M., & Rozing, P. M. (1999). Calibration of the “Flock of Birds” electromagnetic tracking device and its application in shoulder motion studies. Journal of Biomechanics, 32(6), 629–633. https://doi.org/10.1016/s0021-9290(99)00011-1
 
+![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/machine_learning.png)
 >Een boek wat samengesteld is uit ensemble machine learning methodes. Hieruit heb ik voornamelijk info voor de literature review en inspiratie gehaald voor het OR-ensemble te vergelijken met bestaande state-of-the-art methodes. 
+
 Zhang, C., & Ma, Y. (2012). Ensemble Machine Learning. Springer Publishing. https://doi.org/10.1007/978-1-4419-9326-7
 
 Verder had ik andere artikelen gevonden zoals: Li, J., Cheng, K., Wang, S., Morstatter, F., Trevino, R. P., Tang, J., & Liu, H. (2018). Feature Selection. ACM Computing Surveys, 50(6), 1–45. https://doi.org/10.1145/3136625 Dosilovic, F. K., Brcic, M., & Hlupic, N. (2018). Explainable artificial intelligence: A survey. 2018 41st International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO), 38–48. https://doi.org/10.23919/mipro.2018.8400040 A Machine Learning Primer - Mihail Eric
@@ -146,9 +163,11 @@ In week 10 heb ik met Emma gekeken naar de acceleratie van de elleboog vergelijk
 <!-- toc -->
 
 ## Data cleaning
-In week 12 heb ik samen met Emma en Jasmijn de volledige dataset geknipt en gecleaned. Ik heb category 3 gedaan voor alle oefeningen en groepen. Nadat we experimenten hadden uitgevoerd kwamen we tot de conclusie dat er veel ruis en protocol in de dataset zat. Door dit te knippen en transformeren zorgden we ervoor dat we niet het protocol aan het meten zijn. 
+In week 12 heb ik samen met Emma en Jasmijn de volledige dataset geknipt en gecleaned. Ik heb category 3 gedaan voor alle oefeningen en groepen. Nadat we experimenten hadden uitgevoerd kwamen we tot de conclusie dat er veel ruis en protocol in de dataset zat. Deze ruis onstaat bijvoorbeeld al doordat er verschillende artsen de data hebben opgenomen. Soms zaten er zelfs sensoren verkeerd of werden oefeningen dusdanig slecht uitgevoerd dat het als een outlier geclassifiseerd kon worden. Dit verstoord de resultaten van het OR-ensemble. Door dit te knippen en transformeren zorgden we ervoor dat we niet het protocol aan het meten zijn. 
 
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Data%20Visualization/Data_clean_prep.png)
+
+De aanpak was als volgt: elke patiënt werd eerst ingeladen in het movement_all bestand om zo de 3D visualisatie te bekijken. Vervolgens werd handmatig opgeschreven bij welke frame de oefening eigenlijk pas echt begon. Dubbele oefeningen werden ook genoteerd met als doel juist meer data te verkrijgen. Jammergenoeg is ons niet gelukt om deze ook toe te kunnen voegen aan de bestaande dataset tijdens experimenten. 
 <!-- toc -->
 
 ## Data collection
@@ -179,18 +198,6 @@ Wegens mijn vorige universitaire achtergrond heb ik grote bijdrage geleverd aan 
 - 5.3.3 Bagging
 - Bronnenlijst
 - Proofreading en zinnen verbeterd van andere teamleden
-
-Verder heb ik de volgende literatuur gevonden en gebruikt in de paper:
-
-Meskers, C. G. M., Fraterman, H., van der Helm, F. C. T., Vermeulen, H. M., & Rozing, P. M. (1999). Calibration of the “Flock of Birds” electromagnetic tracking device and its application in shoulder motion studies. Journal of Biomechanics, 32(6), 629–633. https://doi.org/10.1016/s0021-9290(99)00011-1  
-Zhang, C., & Ma, Y. (2012). Ensemble Machine Learning. Springer Publishing. https://doi.org/10.1007/978-1-4419-9326-7 
-
-Verder had ik andere artikelen gevonden zoals: 
-Li, J., Cheng, K., Wang, S., Morstatter, F., Trevino, R. P., Tang, J., & Liu, H. (2018). Feature Selection. ACM Computing Surveys, 50(6), 1–45. https://doi.org/10.1145/3136625
-Dosilovic, F. K., Brcic, M., & Hlupic, N. (2018). Explainable artificial intelligence: A survey. 2018 41st International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO), 38–48. https://doi.org/10.23919/mipro.2018.8400040
-A Machine Learning Primer - Mihail Eric
-
-Deze bleken echter niet relevant te zijn voor onze paper. 
 
 ## Mails
 Ik ben van OrthoEyes de contactpersoon en verantwoordelijk voor het plannen voor meetings van buitenaf. Dus wanneer wij bijvoorbeeld meetings wilde inplannen met de fysiotherapie studenten of Jurriaan de Groot. 
