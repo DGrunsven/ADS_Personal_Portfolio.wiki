@@ -177,7 +177,7 @@ De aanpak was als volgt: elke patiënt werd eerst ingeladen in het movement_all 
 <!-- toc -->
 
 ## Data collection
-Op 2 decemember hebben wij als Ortho groep de fysiostudenten van Hogeschool Leiden geholpen met hun protocol. We hebben allemaal verschillende oefeningen uitgevoerd voor de camera voor data collectie. 
+Op 2 decemember hebben wij als Ortho groep de fysiostudenten van Hogeschool Leiden geholpen met hun protocol. We hebben allemaal verschillende oefeningen uitgevoerd voor verschillende cameras met als doel de fysiostudenten een beter inzicht te geven qua effectiviteit van hun opgestelde protocol. Achteraf heb ik hierover een vragenlijst ingevuld. 
 
 <!-- toc -->
 
@@ -189,10 +189,11 @@ Op 2 decemember hebben wij als Ortho groep de fysiostudenten van Hogeschool Leid
 |Week 7|12-10-2020|
 | Week 12 Public Presentation |27-11-2020 |
 | Final Presentation 22 | 22-01-2021 |
-> Voor de Powerpoints zie map: Communication/Presentations
+> Voor de Powerpoints zie map: [Communication/Presentations](https://github.com/DGrunsven/ADS_Personal_Portfolio/tree/main/Communications/Presentations)
 
 ## Summaries
 Tijdens meetings met Jeroen, Tony, Jurriaan, Brian, Ruud, Gerda en Erwin heb ik van elke wekelijkse meeting notulen gemaakt. Deze staan in onze Teams map. In totaal zijn dit 28 pagina's aan notulen geweest. Mijn groepje kon op een later moment altijd terug kijken in de aantekeningen over wat de begeleiders hadden geadviseerd. Dit was erg handig. 
+
 ![](https://github.com/DGrunsven/ADS_Personal_Portfolio/blob/main/Communications/Meetings_notulen.png)
 
 ## Paper
